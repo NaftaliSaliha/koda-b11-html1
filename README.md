@@ -6,38 +6,38 @@ A short article to learn how to use HTML tags with the right format, and enhance
 1. title: text to represent information related to the element and it shows when its hovered
 ![title](img/title.png)
 2. contenteditable: allowing user to edit the content
-![title](img/contenteditable.png)
+![contenteditable](img/contenteditable.png)
 3. type: indicates the numbering type
     - On ul:
-![title](img/type-ul.png)
+![type-ul](img/type-ul.png)
     - On ol:
-![title](img/type-ol.png)
+![type-ol](img/type-ol.png)
 4. value: sets the starting number for that list
-![title](img/value.png)
+![value](img/value.png)
 5. color: change the color of the element
-![title](img/color.png)
+![color](img/color.png)
 6. target: open url in different tab
-![title](img/target.png)
+![target](img/target.png)
 7. width: set the width of the element
-![title](img/width.png)
+![width](img/width.png)
 8. align: to align the element
-![title](img/align.png)
+![align](img/align.png)
 9. popover & popovertarget
     - popover: to hide the content
-    ![title](img/popover.png)
+    ![popover](img/popover.png)
     - popovertarget: to show the hidden popover using id
-    ![title](img/popovertarget.png)
+    ![popovertarget](img/popovertarget.png)
 10. size: to change the size of the element
-![title](img/size.png)
+![size](img/size.png)
 
 ## Full Screenshots
 ### index.js Page
-![title](img/full-index.png)
+![full-index](img/full-index.png)
 
 ### word-explanation Pages
 1. potential.js
-![title](img/potential.png)
+![potential](img/potential.png)
 2. granular.js
-![title](img/granular.png)
+![granular](img/granular.png)
 3. demonstrate.js
-![title](img/demonstrate.png)
+![demonstrate](img/demonstrate.png)
