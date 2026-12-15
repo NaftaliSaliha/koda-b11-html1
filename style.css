@@ -1,0 +1,38 @@
+img {
+  width: 100%;
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.square {
+  list-style-type: square;
+}
+
+.italic-bold {
+  font-style: italic;
+  font-weight: bold;
+}
+
+.blue-line {
+  height: 1px;
+  background-color: blue;
+}
+
+.low-roman {
+  list-style-type: lower-roman;
+}
+
+.align-center {
+  text-align: center;
+}
+
+.low-latin {
+  list-style-type: lower-latin;
+}
+
+.gray-line {
+  height: 3px;
+  background-color: gray;
+}
