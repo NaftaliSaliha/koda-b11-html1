@@ -2,33 +2,15 @@
 ## Description
 A short article to learn how to use HTML tags with the right format, and enhanced it with attributes.
 
-## Attributes
-1. title: text to represent information related to the element and it shows when its hovered
-![title](img/title.png)
-2. contenteditable: allowing user to edit the content
-![contenteditable](img/contenteditable.png)
-3. type: indicates the numbering type
-    - On ul:
-![type-ul](img/type-ul.png)
-    - On ol:
-![type-ol](img/type-ol.png)
-4. value: sets the starting number for that list
-![value](img/value.png)
-5. color: change the color of the element
-![color](img/color.png)
-6. target: open url in different tab
-![target](img/target.png)
-7. width: set the width of the element
-![width](img/width.png)
-8. align: to align the element
-![align](img/align.png)
-9. popover & popovertarget
-    - popover: to hide the content
-    ![popover](img/popover.png)
-    - popovertarget: to show the hidden popover using id
-    ![popovertarget](img/popovertarget.png)
-10. size: to change the size of the element
-![size](img/size.png)
+## Style
+1. list-style-type: indicates the numbering type
+2. background-color: change the background color
+3. height: set the height
+4. font-weight: set the font thickness (ex. bold)
+5. font-style: set the font style (ex. italic)
+6. text-decoration: set the text decoration (ex. underline)
+7. text-align: set the text position
+8. width: set the width
 
 ## Full Screenshots
 ### index.html Page

@@ -11,7 +11,7 @@
 <body>
   <h1 title="page title">WebAssembly with Go: Taking Web Apps to the Next Level</h1>
   <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/1*b4sFFT3X6e0dVCvKAAtMIg.png" alt="banner"
-    width="100%">
+    style="width: 100%;">
 
   <p>You might’ve noticed the increasing chatter around <a href="https://webassembly.org/" target="_blank">WebAssembly
       (WASM)</a> in the
@@ -19,13 +19,14 @@
     is
     vast, and we’ve found it invaluable in enhancing our open source project!</p>
   <p>
-    Hi everyone, I’m part of the team behind <u>Permify</u>, an open-source infra that helps developers to create
+    Hi everyone, I’m part of the team behind <span style="text-decoration: underline;">Permify</span>, an open-source
+    infra that helps developers to create
     and
     manage <a href="word-explanation/granular.html">granular</a> permissions throughout their applications.
   </p>
   <p>
     In this article, I’ll <a href="word-explanation/demonstrate.html">demonstrate</a> why and how we integrated
-    WebAssembly (WASM) into our <u>Playground</u> and
+    WebAssembly (WASM) into our <span style="text-decoration: underline;">Playground</span> and
     gained
     benefits from its collaboration with Golang.
   </p>
@@ -35,21 +36,24 @@
     <br>
     Throughout this post, I’ll be sharing:
   </p>
-  <ul type="square">
-    <li><i><b>A brief explanation of WASM and the benefits of using it with Go.</b></i></li>
-    <li><i><b>A peek into what spurred our choice to integrate WASM in Permify.</b></i></li>
-    <li><i><b>WASM Implementation, including</b></i></li>
-    <li><i><b>Quick Warm Up: WASM Implementation with Go</b></i></li>
-    <li><i><b>Deeper Dive: Permify’s WASM Code Breakdown</b></i></li>
-    <li><i><b>Frontend: Steps to Embed Go WASM in a React Application</b></i></li>
+  <ul style="list-style-type: square;">
+    <span style="font-style: italic; font-weight: bold;">
+      <li>A brief explanation of WASM and the benefits of using it with Go.</li>
+      <li>A peek into what spurred our choice to integrate WASM in Permify.</li>
+      <li>WASM Implementation, including</li>
+      <li>Quick Warm Up: WASM Implementation with Go</li>
+      <li>Deeper Dive: Permify’s WASM Code Breakdown</li>
+      <li>Frontend: Steps to Embed Go WASM in a React Application</li>
+    </span>
   </ul>
   <p>By the end, you should have a clearer understanding of why and how we leveraged WASM’s capabilities for our
     project.
   </p>
-  <hr color="blue">
+  <hr style="height: 1px; background-color: blue;">
 
   <h2>Understanding WebAssembly</h2>
-  <p title="What is WebAssembly?">WebAssembly (Wasm) has established itself as a pivotal technology, enabling quick and efficient code execution in
+  <p title="What is WebAssembly?">WebAssembly (Wasm) has established itself as a pivotal technology, enabling quick and
+    efficient code execution in
     web browsers and forming a robust bridge between web applications and the high-performance typically associated with
     native applications.</p>
 
@@ -59,7 +63,7 @@
     <br>
     Primary Advantages:
   </p>
-  <ol type="i">
+  <ol style="list-style-type: lower-roman;">
     <li>Universal Browser Support: Thanks to its support from all major browsers, Wasm delivers consistent performance
       across diverse platforms.</li>
     <li>Near-Native Performance: Intentionally designed to execute binary code at a speed akin to native applications,
@@ -72,7 +76,7 @@
   </p>
 
   <h3>Blending Go & WebAssembly:</h3>
-  <ol type="i">
+  <ol style="list-style-type: lower-roman;">
     <li value="3">Characteristics of Go: Celebrated for its optimal performance and concurrency handling capabilities,
       Go has carved a sturdy standing within the developer community.</li>
     <li>Synergy with WebAssembly: The translation of Go code into WebAssembly enables developers to effectively utilize
